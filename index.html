@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>litenix.com Bosh sahifa</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #00b09b, #96c93d);
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+            padding-top: 100px;
+        }
+        a {
+            background: white;
+            color: #00b09b;
+            padding: 10px 20px;
+            border-radius: 10px;
+            text-decoration: none;
+        }
+        a:hover {
+            background: #f0f0f0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Salom, {{ user.email }}!</h1>
+    <p>Tizimga muvaffaqiyatli kirdingiz 🎉</p>
+    <a href="{{ url_for('logout') }}">Chiqish</a>
+</body>
+</html>
